@@ -1,1 +1,1 @@
-Check out the database schema below
+https://github.com/nummyrice/where-is-my-table/issues/1#issue-1079365688
