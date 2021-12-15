@@ -8,6 +8,8 @@
 
 ***
 
+
+## BELOW IS FOR REFERENCE AND WILL BE REPLACED WHEN I GENERATE DATABASE IN PSQL
 ### Users
 
 | column name     | data type | details          |
