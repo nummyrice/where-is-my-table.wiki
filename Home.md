@@ -8,6 +8,6 @@ The database is the root of all functionality in this application. Check out det
 
 This wireframe outlines some of the basic components of this app for reference during development.
 
-# [User Stories]()
+# [User Stories](https://github.com/nummyrice/where-is-my-table/wiki/User-Stories)
 
 See every step of application interactions here.
