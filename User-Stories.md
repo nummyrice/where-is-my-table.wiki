@@ -140,3 +140,38 @@ User Story
 As a restaurant employee I want to be able to look up guests if they already have an account (```/users```) so that I can easily add them to the reservation
 
 Acceptance Criteria
+- [ ] as mentioned before, when selecting a new reservation you must attach a guest
+- [ ] the first step is to search for their phone number, name, or email to determine if they already exist as a user.
+- [ ] the search bar to the right on the reservation modal will allow an employee to search through the users table and attempt to locate the guests account
+
+# Waitlist
+
+### Add Waiting Guest
+User Story
+As a restaurant employee I want to add a new guest to the waiting list (```/waitlist```) so that we can keep tabs on who needs to be sat next
+
+Acceptance Criteria
+- [ ] on the left main page sidebar is a row for waitlist. At the end of the row is a plus button which will bring up the modal for adding guests to the waitlist
+- [ ] this modal contains a column for today's date, guest count, and the quoted wait time.
+- [ ] just as with the Add Reservation Modal, the right most portion of the modal is reserved for looking-up/creating a guest for the waitlist
+- [ ] when this modal is submitted, the guest will be added to the waiting list drop down under waitlist on the sidebar
+- [ ] most importantly, the timer will start to click down from the quoted time
+- [ ] after the timer hits zero it will turn red and start counting into "negative" time
+
+### Edit Waiting Guest
+User Story
+As a restaurant employee I want to edit a waitlisted guest (```/waitlist```) so that the party size is properly reflected.
+
+Acceptance Criteria
+- [ ] on the left main sidebar, when the waitlist is selected, the drop down of all waitlisted guests will be displayed in chronological order
+- [ ] when selected, the "Add to Waitlist" modal will appear allowing you to adjust any details and return them to the waitlist
+- [ ] Each waitlist entry has a default status of waiting
+- [ ] by clicking the symbol on the left side of the entry, the status can be adjusted from "waiting" to "partially sat", and "sat"
+
+### Delete waiting Guest
+User Story
+As a restaurant employee i want to delete a guest from the waitlist (```/waitlist) in case they no longer need a table.
+
+Acceptance Criteria
+- [ ] on the right of each waitlist entry there is a trashcan icon. When selected a confirmation modal will appear which then deletes the entry from the waitlist upon confirmation
+
