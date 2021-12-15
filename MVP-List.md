@@ -16,9 +16,9 @@ Where's my Table?! is a restaurant table booking and waitlist app meant meant to
 * waitlist entry statuses can be updated
 * waitlist entries can be edited and deleted as well
 
-** 4. Table Layout
+## 4. Table Layout
 * full CRUD features for table and section feature allowing restaurants to customize their layout
 
-** 5. Upload to Heroku
+## 5. Upload to Heroku
 
-** 6. Production Read Me 
+## 6. Production Read Me 
